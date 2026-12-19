@@ -1,0 +1,29 @@
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+# Credentials and personal machine settings
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Private papers, college documents, backups and generated output
+archive/
+app_backup/
+sample_papers/
+documentation/
+evidence/
+*.pdf
+!Sensor_Study.pdf
+*.docx
+*.pptx
+*.zip
+PaperLens_analysis*.txt
+summary*.txt
